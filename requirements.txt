@@ -1,0 +1,9 @@
+torch==2.9.0
+torchvision==0.24.0
+flask>=2.3.0
+pillow>=9.0.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+lime>=0.2.0
+scikit-image>=0.19.0
+torchcam>=0.3.0
